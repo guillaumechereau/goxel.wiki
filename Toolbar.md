@@ -37,7 +37,7 @@ Image: allow to set the image size and origin.
 Render: start the rendering with a path tracer, for more realistic images.
 
 * ![image](https://github.com/guillaumechereau/goxel/assets/107679/bb7c55b5-370d-4ce1-b772-30681f5269e6)
-Export: export panel, with additional options not available when exporting directly from the menu bar.
+Export: [[export]] panel, with additional options not available when exporting directly from the menu bar.
 
 
 

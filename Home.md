@@ -1,3 +1,3 @@
 Welcome to the goxel wiki!
 
-For the moment this is empty.  Please contact me if you want to help to write the documentation.
+This is a work in progress.  Please contribute to this wiki by creating new pages!
